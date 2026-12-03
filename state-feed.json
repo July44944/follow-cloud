@@ -2,7 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote": 1795624921254,
     "https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook": 1795795246198,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.15BUahSvjAk.L.X.O/am=ggAQABjQBAAw/d=1/ed=1/rs=AHrnUqV596lPrKNqrJhCaDc8tAeM4TNm5Q/m=homeview,_b,_tp": 1795877842573,
     "https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control": 1795877843583,
@@ -16,6 +15,8 @@
     "https://cloud.google.com/blog/products/api-management": 1796173279736,
     "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell": 1796173280500,
     "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno": 1796173281077,
-    "https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty": 1796173281673
+    "https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty": 1796173281673,
+    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.GnWFq28uuSE.L.X.O/am=ggQEADBAEwDA/d=1/ed=1/rs=AHrnUqX_aOt7-c5AGtC_jwCClTiE5vN-_w/m=homeview,_b,_tp": 1796277929176,
+    "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead": 1796277929979
   }
 }
