@@ -2,16 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://a0.awsstatic.com/main/images/site/fav/favicon.ico": 1796173269069,
-    "https://a0.awsstatic.com/main/images/site/touch-icon-iphone-114-smile.png": 1796173269583,
-    "https://azure.microsoft.com/en-us/blog/wp-content/plugins/ms-metrics/assets/js/at.2.9.0.js": 1796173270265,
-    "https://azure.microsoft.com/en-us/blog/feed": 1796173270835,
-    "https://azure.microsoft.com/en-us/blog/comments/feed": 1796173271870,
-    "https://cloud.google.com/blog/products/ai-machine-learning": 1796173272807,
-    "https://cloud.google.com/blog/products/api-management": 1796173279736,
-    "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell": 1796173280500,
-    "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno": 1796173281077,
-    "https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty": 1796173281673,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.GnWFq28uuSE.L.X.O/am=ggQEADBAEwDA/d=1/ed=1/rs=AHrnUqX_aOt7-c5AGtC_jwCClTiE5vN-_w/m=homeview,_b,_tp": 1796277929176,
     "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead": 1796277929979,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.53kF8nBr8zw.L.X.O/am=AgEIAGCAJgCAAQ/d=1/ed=1/rs=AHrnUqWjsaCNQiMj2YPEKD6EP2VjnaOKnA/m=homeview,_b,_tp": 1796393684597,
@@ -19,6 +9,13 @@
     "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt": 1796393686003,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.wMTYyrzUT2k.L.X.O/am=AgEIAGCAJgCAAQ/d=1/ed=1/rs=AHrnUqUOrJ8LEVufjFH_TwgEnXhv8IIxUg/m=homeview,_b,_tp": 1796483214206,
     "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness": 1796667444115,
-    "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform": 1796751291579
+    "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform": 1796751291579,
+    "https://a0.awsstatic.com/main/images/site/fav/favicon.ico": 1796845988493,
+    "https://a0.awsstatic.com/main/images/site/touch-icon-iphone-114-smile.png": 1796845989021,
+    "https://azure.microsoft.com/en-us/blog/wp-content/plugins/ms-metrics/assets/js/at.2.9.0.js": 1796845989634,
+    "https://azure.microsoft.com/en-us/blog/feed": 1796845990329,
+    "https://azure.microsoft.com/en-us/blog/comments/feed": 1796845991412,
+    "https://cloud.google.com/blog/products/ai-machine-learning": 1796845992355,
+    "https://cloud.google.com/blog/products/api-management": 1796845993057
   }
 }
