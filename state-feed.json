@@ -2,8 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.GnWFq28uuSE.L.X.O/am=ggQEADBAEwDA/d=1/ed=1/rs=AHrnUqX_aOt7-c5AGtC_jwCClTiE5vN-_w/m=homeview,_b,_tp": 1796277929176,
-    "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead": 1796277929979,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.53kF8nBr8zw.L.X.O/am=AgEIAGCAJgCAAQ/d=1/ed=1/rs=AHrnUqWjsaCNQiMj2YPEKD6EP2VjnaOKnA/m=homeview,_b,_tp": 1796393684597,
     "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore": 1796393685407,
     "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt": 1796393686003,
@@ -16,6 +14,10 @@
     "https://azure.microsoft.com/en-us/blog/feed": 1796845990329,
     "https://azure.microsoft.com/en-us/blog/comments/feed": 1796845991412,
     "https://cloud.google.com/blog/products/ai-machine-learning": 1796845992355,
-    "https://cloud.google.com/blog/products/api-management": 1796845993057
+    "https://cloud.google.com/blog/products/api-management": 1796845993057,
+    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.1vHPQsvPmcs.L.X.O/am=EgIAAMAATQAAAw/d=1/ed=1/rs=AHrnUqUGc-K0SKkzK5oFRQI4ONWgU0OuvA/m=homeview,_b,_tp": 1796939609101,
+    "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how": 1796939609961,
+    "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation": 1796939610620,
+    "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines": 1796939611276
   }
 }
