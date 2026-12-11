@@ -2,9 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.53kF8nBr8zw.L.X.O/am=AgEIAGCAJgCAAQ/d=1/ed=1/rs=AHrnUqWjsaCNQiMj2YPEKD6EP2VjnaOKnA/m=homeview,_b,_tp": 1796393684597,
-    "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore": 1796393685407,
-    "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt": 1796393686003,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.wMTYyrzUT2k.L.X.O/am=AgEIAGCAJgCAAQ/d=1/ed=1/rs=AHrnUqUOrJ8LEVufjFH_TwgEnXhv8IIxUg/m=homeview,_b,_tp": 1796483214206,
     "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness": 1796667444115,
     "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform": 1796751291579,
@@ -18,6 +15,8 @@
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.1vHPQsvPmcs.L.X.O/am=EgIAAMAATQAAAw/d=1/ed=1/rs=AHrnUqUGc-K0SKkzK5oFRQI4ONWgU0OuvA/m=homeview,_b,_tp": 1796939609101,
     "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how": 1796939609961,
     "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation": 1796939610620,
-    "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines": 1796939611276
+    "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines": 1796939611276,
+    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.3ScmwFCx3VQ.L.X.O/am=EgIAAAADNAEADA/d=1/ed=1/rs=AHrnUqVET5CykTJxxWaoA__MbGcJlAxKWg/m=homeview,_b,_tp": 1797029207916,
+    "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry": 1797029208695
   }
 }
