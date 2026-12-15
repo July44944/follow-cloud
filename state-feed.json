@@ -2,7 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness": 1796667444115,
     "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform": 1796751291579,
     "https://a0.awsstatic.com/main/images/site/fav/favicon.ico": 1796845988493,
     "https://a0.awsstatic.com/main/images/site/touch-icon-iphone-114-smile.png": 1796845989021,
@@ -16,6 +15,9 @@
     "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation": 1796939610620,
     "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines": 1796939611276,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.3ScmwFCx3VQ.L.X.O/am=EgIAAAADNAEADA/d=1/ed=1/rs=AHrnUqVET5CykTJxxWaoA__MbGcJlAxKWg/m=homeview,_b,_tp": 1797029207916,
-    "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry": 1797029208695
+    "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry": 1797029208695,
+    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.EW33bMVCSl0.L.X.O/am=EgQAAAAGaAIAGA/d=1/ed=1/rs=AHrnUqVPy40R7kitmuxlok-QCWZPoMLTkw/m=homeview,_b,_tp": 1797293947174,
+    "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next": 1797293948013,
+    "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company": 1797293948578
   }
 }
