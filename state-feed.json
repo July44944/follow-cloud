@@ -2,10 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.1vHPQsvPmcs.L.X.O/am=EgIAAMAATQAAAw/d=1/ed=1/rs=AHrnUqUGc-K0SKkzK5oFRQI4ONWgU0OuvA/m=homeview,_b,_tp": 1796939609101,
-    "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how": 1796939609961,
-    "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation": 1796939610620,
-    "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines": 1796939611276,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.3ScmwFCx3VQ.L.X.O/am=EgIAAAADNAEADA/d=1/ed=1/rs=AHrnUqVET5CykTJxxWaoA__MbGcJlAxKWg/m=homeview,_b,_tp": 1797029207916,
     "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry": 1797029208695,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.EW33bMVCSl0.L.X.O/am=EgQAAAAGaAIAGA/d=1/ed=1/rs=AHrnUqVPy40R7kitmuxlok-QCWZPoMLTkw/m=homeview,_b,_tp": 1797293947174,
@@ -22,6 +18,8 @@
     "https://azure.microsoft.com/en-us/blog/comments/feed": 1797509771780,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.Wz7u7oinquY.L.X.O/am=EgQAAAAGNAEADA/d=1/ed=1/rs=AHrnUqXhOcqrWzfFHfl75CT-plwLIY21mQ/m=homeview,_b,_tp": 1797509772585,
     "https://cloud.google.com/blog/products/ai-machine-learning": 1797509773175,
-    "https://cloud.google.com/blog/products/api-management": 1797509773760
+    "https://cloud.google.com/blog/products/api-management": 1797509773760,
+    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.NXffvXsYm20.L.X.O/am=EgQAAAAGNAEAGA/d=1/ed=1/rs=AHrnUqXHfJYqk4BxVo7uP_AdtrfrEGYp6Q/m=homeview,_b,_tp": 1797594906376,
+    "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer": 1797594907105
   }
 }
