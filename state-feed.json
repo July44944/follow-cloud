@@ -2,9 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.EW33bMVCSl0.L.X.O/am=EgQAAAAGaAIAGA/d=1/ed=1/rs=AHrnUqVPy40R7kitmuxlok-QCWZPoMLTkw/m=homeview,_b,_tp": 1797293947174,
-    "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next": 1797293948013,
-    "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company": 1797293948578,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.-oSsjuPAbbw.L.X.O/am=EgQAAAAGNAEADA/d=1/ed=1/rs=AHrnUqXFMBiTGxM0dPkgU6fFUrnxxeUKqw/m=homeview,_b,_tp": 1797385849944,
     "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live": 1797385850840,
     "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do": 1797385851489,
@@ -21,6 +18,9 @@
     "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer": 1797594907105,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.FEzy_4oJpp8.L.X.O/am=EgQAAAAGNAEAGA/d=1/ed=1/rs=AHrnUqXimA9jKzJH6W2dnh0eagRV4S5ZiQ/m=homeview,_b,_tp": 1797679496165,
     "https://www.cncf.io/blog/2026/12/18/istio-pqc-update": 1797679496988,
-    "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management": 1797861853719
+    "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management": 1797861853719,
+    "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city": 1797945781129,
+    "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3": 1797945781672,
+    "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes": 1797945782210
   }
 }
