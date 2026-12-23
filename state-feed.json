@@ -2,9 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.-oSsjuPAbbw.L.X.O/am=EgQAAAAGNAEADA/d=1/ed=1/rs=AHrnUqXFMBiTGxM0dPkgU6fFUrnxxeUKqw/m=homeview,_b,_tp": 1797385849944,
-    "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live": 1797385850840,
-    "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do": 1797385851489,
     "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem": 1797439098903,
     "https://a0.awsstatic.com/main/images/site/fav/favicon.ico": 1797509768939,
     "https://a0.awsstatic.com/main/images/site/touch-icon-iphone-114-smile.png": 1797509769445,
@@ -21,6 +18,7 @@
     "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management": 1797861853719,
     "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city": 1797945781129,
     "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3": 1797945781672,
-    "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes": 1797945782210
+    "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes": 1797945782210,
+    "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack": 1798030818922
   }
 }
