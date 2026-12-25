@@ -2,8 +2,6 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.NXffvXsYm20.L.X.O/am=EgQAAAAGNAEAGA/d=1/ed=1/rs=AHrnUqXHfJYqk4BxVo7uP_AdtrfrEGYp6Q/m=homeview,_b,_tp": 1797594906376,
-    "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer": 1797594907105,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.FEzy_4oJpp8.L.X.O/am=EgQAAAAGNAEAGA/d=1/ed=1/rs=AHrnUqXimA9jKzJH6W2dnh0eagRV4S5ZiQ/m=homeview,_b,_tp": 1797679496165,
     "https://www.cncf.io/blog/2026/12/18/istio-pqc-update": 1797679496988,
     "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management": 1797861853719,
@@ -18,6 +16,9 @@
     "https://azure.microsoft.com/en-us/blog/comments/feed": 1798117716405,
     "https://cloud.google.com/blog/products/ai-machine-learning": 1798117717371,
     "https://cloud.google.com/blog/products/api-management": 1798117728124,
-    "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all": 1798117728996
+    "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all": 1798117728996,
+    "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm": 1798203515795,
+    "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt": 1798203516419,
+    "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas": 1798203517043
   }
 }
