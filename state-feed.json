@@ -2,19 +2,19 @@
   "seenTweets": {},
   "seenVideos": {},
   "seenArticles": {
-    "https://a0.awsstatic.com/main/images/site/fav/favicon.ico": 1798117713217,
-    "https://a0.awsstatic.com/main/images/site/touch-icon-iphone-114-smile.png": 1798117713731,
-    "https://azure.microsoft.com/en-us/blog/wp-content/plugins/ms-metrics/assets/js/at.2.9.0.js": 1798117714476,
-    "https://azure.microsoft.com/en-us/blog/feed": 1798117715150,
-    "https://azure.microsoft.com/en-us/blog/comments/feed": 1798117716405,
-    "https://cloud.google.com/blog/products/ai-machine-learning": 1798117717371,
-    "https://cloud.google.com/blog/products/api-management": 1798117728124,
-    "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all": 1798117728996,
     "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm": 1798203515795,
     "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt": 1798203516419,
     "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas": 1798203517043,
     "https://www.gstatic.com/_/mss/boq-cloudx-web-blog/_/ss/k=boq-cloudx-web-blog.TransformBlogUi.FEzy_4oJpp8.L.X.O/am=EgQAAAAGNAEAGA/d=1/ed=1/rs=AHrnUqXimA9jKzJH6W2dnh0eagRV4S5ZiQ/m=homeview,_b,_tp": 1798287596109,
     "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api": 1798471647875,
-    "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails": 1798554458373
+    "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails": 1798554458373,
+    "https://a0.awsstatic.com/main/images/site/fav/favicon.ico": 1798724962787,
+    "https://a0.awsstatic.com/main/images/site/touch-icon-iphone-114-smile.png": 1798724963294,
+    "https://azure.microsoft.com/en-us/blog/wp-content/plugins/ms-metrics/assets/js/at.2.9.0.js": 1798724965099,
+    "https://azure.microsoft.com/en-us/blog/feed": 1798724965702,
+    "https://azure.microsoft.com/en-us/blog/comments/feed": 1798724967484,
+    "https://cloud.google.com/blog/products/ai-machine-learning": 1798724968392,
+    "https://cloud.google.com/blog/products/api-management": 1798724977777,
+    "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub": 1798724978745
   }
 }
